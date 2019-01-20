@@ -1,5 +1,5 @@
-## custom linux install on rugged laptop
-## still a WIP - expected this to be updated
+# custom linux install on rugged laptop
+# still a WIP / learning experience
 ##
 ## distro: debian 9
 ## wm: bspwm
