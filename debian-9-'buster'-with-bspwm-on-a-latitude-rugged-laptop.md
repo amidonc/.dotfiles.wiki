@@ -1,6 +1,6 @@
-## custom linux install on rugged laptop
+# custom linux install on rugged laptop
 ### still a WIP / learning experience
-### distro: debian 9
+distro: debian 9</n>
 wm: bspwm
 terminal: rxvt
 shell: bash
