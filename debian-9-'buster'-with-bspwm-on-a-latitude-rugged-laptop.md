@@ -28,10 +28,10 @@ debian 9.6 stable - expert
 		install standard system tools
 	install grub
   
-## update system
-  sudo apt update
+### update system
+`sudo apt update`
 	
-## install core packages, include apt-listbugs when running testing or unstable
+### install core packages, include apt-listbugs when running testing or unstable
 	apt install vim apt-listbugs build-essential
 
 ## if you allow root login during install, install sudo and add user to the sudo group
