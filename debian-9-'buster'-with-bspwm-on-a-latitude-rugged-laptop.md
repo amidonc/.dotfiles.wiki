@@ -1,11 +1,10 @@
-## custom linux install on rugged laptop
-## still a WIP / learning experience
-##
-## distro: debian 9
-## wm: bspwm
-## terminal: rxvt
-## shell: bash
-## dotfiles https://github.com/amidonc/.dotfiles
+### custom linux install on rugged laptop
+### still a WIP / learning experience
+distro: debian 9
+wm: bspwm
+terminal: rxvt
+shell: bash
+dotfiles https://github.com/amidonc/.dotfiles
 
 debian 9.6 stable - expert
 	setup users and passwords
