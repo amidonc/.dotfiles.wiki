@@ -63,12 +63,16 @@ still a WIP / learning experience, i am no linux expert
 	set clock to UTC - yes
 	
 **update system**
-   `sudo apt update`	
+
+   `sudo apt update`
+	
 **install core packages, include apt-listbugs when running testing or unstable**
+
    `apt install vim apt-listbugs build-essential firmware-atheros firmware-misc-nonfree `
    `sudo reboot`
    
 **update to buster / unstable**
+
 `sudo vi /etc/apt/sources.list`
 
 	## comment out old sources, update with buster / unstable
@@ -82,9 +86,12 @@ still a WIP / learning experience, i am no linux expert
 	deb-src http://ftp.us.debian.org/debian buster-updates main contrib
 
 **update package list**
+
   `sudo apt update`
-## peform a full system upgrade
-  sudo apt full-upgrade
+
+**peform a full system upgrade**
+
+  `sudo apt full-upgrade`
     ## configuring libc6
       restart services without asking <Yes>
       
