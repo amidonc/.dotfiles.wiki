@@ -10,10 +10,12 @@ still a WIP / learning experience, i am no linux expert
 * dotfiles https://github.com/amidonc/.dotfiles
 
 **start debian install**
-  - boot debian 9.6 netinst install media
-    + advanced options
-      - graphic expert install
-	+ setup users and passwords
+    boot debian 9.6 netinst install media
+      advanced options
+
+         expert install _**or** graphic expert install_
+
+      setup users and passwords
 		shadow passwords - yes
 		allow login as root - no
 	partition disks
