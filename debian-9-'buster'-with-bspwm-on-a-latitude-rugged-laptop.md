@@ -12,13 +12,13 @@ still a WIP / learning experience, i am no linux expert
 **start debian install**
 
     boot debian 9.6 netinst install media
-       advanced option
-           expert install _**or** graphic expert install_>
+      advanced option
+        expert install **or** graphic expert install
     choose language
-        language
-        country, territory, area	
-        default locale
-        addiditonal locales
+      language
+      country, territory, area	
+      default locale
+      addiditonal locales
     configure keyboard
     detect and mount cd-rom
     load installer components from cd
@@ -27,40 +27,40 @@ still a WIP / learning experience, i am no linux expert
     hostname
     domain name
     setup users and passwords
-        shadow passwords - yes
-		allow login as root - i choose no and use sudo
-		full name
-		username
-		password
-	configure clock
-		set clock using NTP - yes
-		select timezone
-	detect disk
-	partition disks
-		partitioning method - guided, use entire disk, set up encrypted LVM
-		select disk
-		partitioning scheme - seperate home, var and tmp partitions
-		encryption password
-		name the volume group
-		finish and write changes to disk
-	install base system
-		linux-image-amd64
-		targeted
-	configure package manager
-		network mirror - yes, http
-		non-free - yes, for bluetooth and intel i915 firmwares
-		contrib -  yes
-		enable source: yes
-		security update: yes
-		release updates: yes
-		backported software: no
-	select and install software
-	    package survey - no
-		select only SSH server and standard system tools
-	install grub bootloader
-		force grub to EFI - yes
-	finish the installation
-	set clock to UTC - yes
+      shadow passwords - yes
+      allow login as root - i choose no and use sudo
+      full name
+      username
+      password
+    configure clock
+      set clock using NTP - yes
+      select timezone
+    detect disk
+    partition disks
+      partitioning method - guided, use entire disk, set up encrypted LVM
+      select disk
+      partitioning scheme - seperate home, var and tmp partitions
+      encryption password
+      name the volume group
+      finish and write changes to disk
+    install base system
+      linux-image-amd64
+      targeted
+      configure package manager
+        network mirror - yes, http
+	non-free - yes, bluetooth and intel i915 firmwares are non-free
+	contrib -  yes
+	enable source: yes
+	  security update: yes
+	  release updates: yes
+	  backported software: no
+    select and install software
+      package survey - no
+      select only SSH server and standard system tools
+    install grub bootloader
+      force grub to EFI - yes
+    finish the installation
+    set clock to UTC - yes
 	
 **update system**
 
@@ -93,17 +93,20 @@ still a WIP / learning experience, i am no linux expert
 
   `sudo apt full-upgrade`
 
-  `  **configuring libc6**`
-
-  `    restart services without asking: yes`
+     configuring libc6
+     restart services without asking: yes
       
 ## reboot
-  sudo reboot
+  `sudo reboot`
 
 ## do a bit of cleanup
-  sudo apt autoremove
-  sudo apt clean
-  dpkg --list |grep "^rc" | cut -d " " -f 3 | xargs sudo dpkg --purge
 
+    sudo apt autoremove
+    sudo apt clean
+    dpkg --list |grep "^rc" | cut -d " " -f 3 | xargs sudo dpkg --purge
+
+
+start installing X and a window manager
 ## xorg
-  sudo apt install xorg xdg-utils upower pulseaudio pavucontrol git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock
+
+   `sudo apt install xorg xdg-utils upower pulseaudio pavucontrol git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome`
