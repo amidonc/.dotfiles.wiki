@@ -1,12 +1,13 @@
-# custom linux install on latitude rugged 
-### still a WIP / learning experience
+**custom linux install on latitude rugged**
+
+the idea was to start with a debian 9.6 minimal, install xorg and bspwm and customize it
+
+still a WIP / learning experience, i am no linux expert
 * distro: debian 
 * wm: bspwm
 * terminal: rxvt
 * shell: bash
 * dotfiles https://github.com/amidonc/.dotfiles
-
-the idea was to start with a debian 9.6 minimal install, 
 
 debian 9.6 stable - expert
 	setup users and passwords
