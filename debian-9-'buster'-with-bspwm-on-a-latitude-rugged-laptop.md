@@ -92,8 +92,8 @@ still a WIP / learning experience, i am no linux expert
 **peform a full system upgrade**
 
   `sudo apt full-upgrade`
-    ## configuring libc6
-      restart services without asking <Yes>
+  '**configuring libc6**'
+  '     restart services without asking: yes'
       
 ## reboot
   sudo reboot
