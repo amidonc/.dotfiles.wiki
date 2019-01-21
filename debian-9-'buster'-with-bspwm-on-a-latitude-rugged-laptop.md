@@ -8,19 +8,19 @@ still a WIP / learning experience, i am no linux expert
 * terminal: rxvt
 * shell: bash
 * dotfiles https://github.com/amidonc/.dotfiles
-
+&nbsp;
 **start debian install**
-    boot debian 9.6 netinst install media
-      advanced options
 
-         expert install _**or** graphic expert install_
+boot debian 9.6 netinst install media
+advanced option
+&nbsp; &nbsp;expert install _**or** graphic expert install_
 
       setup users and passwords
-		shadow passwords - yes
-		allow login as root - no
+	shadow passwords - yes
+	allow login as root - no
 	partition disks
-		use entire disk and setup LVM encryption
-		seperate home,var,tmp
+	use entire disk and setup LVM encryption
+	seperate home,var,tmp
 	install base system
 	linux-image-amd64
 	targeted
@@ -41,15 +41,13 @@ still a WIP / learning experience, i am no linux expert
    `sudo apt update`	
 
 **install core packages, include apt-listbugs when running testing or unstable**
-
    `apt install vim apt-listbugs build-essential`
-
 ### if you allow root login during install, install sudo and add user to the sudo group
-    `sudo apt install sudo`
-    `sudo adduser <USERNAME> sudo`
+    'sudo apt install sudo'
+    'sudo adduser <USERNAME> sudo'
 
 ### reboot
-    `sudo reboot`
+   sudo reboot
 
 ### update to buster / unstable
 `sudo vi /etc/apt/sources.list`
