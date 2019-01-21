@@ -9,8 +9,11 @@ still a WIP / learning experience, i am no linux expert
 * shell: bash
 * dotfiles https://github.com/amidonc/.dotfiles
 
-debian 9.6 stable - expert
-	setup users and passwords
+**start debian install**
+  - boot debian 9.6 netinst install media
+    + advanced options
+      - graphic expert install
+	+ setup users and passwords
 		shadow passwords - yes
 		allow login as root - no
 	partition disks
