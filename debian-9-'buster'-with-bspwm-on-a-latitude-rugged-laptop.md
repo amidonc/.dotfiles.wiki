@@ -1,10 +1,12 @@
-# custom linux install on rugged laptop
+# custom linux install on latitude rugged 
 ### still a WIP / learning experience
 * distro: debian 
 * wm: bspwm
 * terminal: rxvt
 * shell: bash
 * dotfiles https://github.com/amidonc/.dotfiles
+
+the idea was to start with a debian 9.6 minimal install, 
 
 debian 9.6 stable - expert
 	setup users and passwords
@@ -14,35 +16,37 @@ debian 9.6 stable - expert
 		use entire disk and setup LVM encryption
 		seperate home,var,tmp
 	install base system
-		linux-image-amd64
-		targeted
+	linux-image-amd64
+	targeted
 	package manager
-		non-free: yes
-		contrib: yes
-		enable source: yes
-		security update: yes
-		release updates: yes
-		backported software: no
+	non-free: yes
+	contrib: yes
+	enable source: yes
+	security update: yes
+	release updates: yes
+	backported software: no
 	select and install components
-		install SSH server
-		install standard system tools
+	install SSH server
+	install standard system tools
 	install grub
-  
-### update system
-`sudo apt update`
-	
-### install core packages, include apt-listbugs when running testing or unstable
-	apt install vim apt-listbugs build-essential
 
-## if you allow root login during install, install sudo and add user to the sudo group
-  sudo apt install sudo
-  sudo adduser <USERNAME> sudo
+**update system**
 
-## reboot
-  sudo reboot
+   `sudo apt update`	
 
-## update to buster / unstable
-sudo vi /etc/apt/sources.list
+**install core packages, include apt-listbugs when running testing or unstable**
+
+   `apt install vim apt-listbugs build-essential`
+
+### if you allow root login during install, install sudo and add user to the sudo group
+    `sudo apt install sudo`
+    `sudo adduser <USERNAME> sudo`
+
+### reboot
+    `sudo reboot`
+
+### update to buster / unstable
+`sudo vi /etc/apt/sources.list`
 
 	## comment out old sources, update with buster / unstable
 	deb http://ftp.us.debian. org/debian buster main contrib
