@@ -8,62 +8,81 @@ still a WIP / learning experience, i am no linux expert
 * terminal: rxvt
 * shell: bash
 * dotfiles https://github.com/amidonc/.dotfiles
-&nbsp;
+
 **start debian install**
 
-boot debian 9.6 netinst install media
-advanced option
-&nbsp; &nbsp;expert install _**or** graphic expert install_
-
-      setup users and passwords
-	shadow passwords - yes
-	allow login as root - no
+    boot debian 9.6 netinst install media
+       advanced option
+           expert install _**or** graphic expert install_>
+    choose language
+        language
+        country, territory, area	
+        default locale
+        addiditonal locales
+    configure keyboard
+    detect and mount cd-rom
+    load installer components from cd
+    detect network hardware
+    configure the network
+    hostname
+    domain name
+    setup users and passwords
+        shadow passwords - yes
+		allow login as root - i choose no and use sudo
+		full name
+		username
+		password
+	configure clock
+		set clock using NTP - yes
+		select timezone
+	detect disk
 	partition disks
-	use entire disk and setup LVM encryption
-	seperate home,var,tmp
+		partitioning method - guided, use entire disk, set up encrypted LVM
+		select disk
+		partitioning scheme - seperate home, var and tmp partitions
+		encryption password
+		name the volume group
+		finish and write changes to disk
 	install base system
-	linux-image-amd64
-	targeted
-	package manager
-	non-free: yes
-	contrib: yes
-	enable source: yes
-	security update: yes
-	release updates: yes
-	backported software: no
-	select and install components
-	install SSH server
-	install standard system tools
-	install grub
-
+		linux-image-amd64
+		targeted
+	configure package manager
+		network mirror - yes, http
+		non-free - yes, for bluetooth and intel i915 firmwares
+		contrib -  yes
+		enable source: yes
+		security update: yes
+		release updates: yes
+		backported software: no
+	select and install software
+	    package survey - no
+		select only SSH server and standard system tools
+	install grub bootloader
+		force grub to EFI - yes
+	finish the installation
+	set clock to UTC - yes
+	
 **update system**
-
    `sudo apt update`	
-
 **install core packages, include apt-listbugs when running testing or unstable**
-   `apt install vim apt-listbugs build-essential`
-### if you allow root login during install, install sudo and add user to the sudo group
-    'sudo apt install sudo'
-    'sudo adduser <USERNAME> sudo'
-
-### reboot
-   sudo reboot
-
-### update to buster / unstable
+   `apt install vim apt-listbugs build-essential firmware-atheros firmware-misc-nonfree `
+   `sudo reboot`
+   
+**update to buster / unstable**
 `sudo vi /etc/apt/sources.list`
 
 	## comment out old sources, update with buster / unstable
-	deb http://ftp.us.debian. org/debian buster main contrib
-	deb-src http://ftp.us.debian.org/debian buster main contrib
+	deb http://ftp.us.debian. org/debian buster main contrib non-free
+	deb-src http://ftp.us.debian.org/debian buster main contrib non-free
 
-	deb http://ftp.us.debian.org/debian-security/ buster/updates main contrib
-	deb-src http://ftp.us.debian.org/debian-security/ buster/updates main contrib
+	deb http://ftp.us.debian.org/debian-security/ buster/updates main contrib non-free
+	deb-src http://ftp.us.debian.org/debian-security/ buster/updates main contrib non-free
 
 	deb http://ftp.us.debian.org/debian buster-updates main contrib		
 	deb-src http://ftp.us.debian.org/debian buster-updates main contrib
 
-## update package list
-  sudo apt update
+**update package list**
+  `sudo apt update`
 ## peform a full system upgrade
   sudo apt full-upgrade
     ## configuring libc6
@@ -76,9 +95,6 @@ advanced option
   sudo apt autoremove
   sudo apt clean
   dpkg --list |grep "^rc" | cut -d " " -f 3 | xargs sudo dpkg --purge
-
-## firmwares for laptop
-sudo apt install firmware-atheros firmware-misc-nonfree 
 
 ## xorg
   sudo apt install xorg xdg-utils upower pulseaudio pavucontrol git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock
