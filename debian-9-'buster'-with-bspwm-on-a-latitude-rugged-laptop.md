@@ -135,7 +135,8 @@ sudo vim /etc/initramfs-tools/modules
 sudo service [lightdm|kdm|gdm|mdm] restart
 
 **open up terminal**
-<super> + enter
+
+    <super> + enter
 
 
 ***
