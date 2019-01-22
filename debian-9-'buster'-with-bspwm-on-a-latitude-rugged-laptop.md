@@ -110,3 +110,8 @@ start installing X and a window manager
 ## xorg
 
 `sudo apt install xorg xcb xdg-utils upower pulseaudio pavucontrol git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome`
+
+
+***
+
+https://raw.githubusercontent.com/baskerville/bspwm/master/contrib/freedesktop/bspwm.desktop
