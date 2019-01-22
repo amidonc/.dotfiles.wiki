@@ -111,6 +111,8 @@ start installing X and a window manager
 
 `sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol accountsservice git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome librsvg2-bin`
 
+**copying and modifying config files**
+
 **copy bspwm and sxhkdrc**
 
 mkdir -p ~/.config/bspwm ~/.config/sxhkdrc
@@ -121,6 +123,16 @@ cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
 
 chmod +x ~/.config/bspwm/bspwmrc
 
-***
 
-https://raw.githubusercontent.com/baskerville/bspwm/master/contrib/freedesktop/bspwm.desktop
+**plymouth configuration**
+
+sudo vim /etc/initramfs-tools/modules
+
+    intel_agp
+    drm
+    i915 modeset=1
+
+sudo service [lightdm|kdm|gdm|mdm] restart
+
+**open up terminal**
+<super> + enter
