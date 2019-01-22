@@ -113,15 +113,15 @@ start installing X and a window manager
 
 **copying and modifying config files**
 
-**copy bspwm and sxhkdrc**
+copy bspwm and sxhkdrc
 
-mkdir -p ~/.config/bspwm ~/.config/sxhkdrc
+   mkdir -p ~/.config/bspwm ~/.config/sxhkdrc
 
-cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc
+   cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc
 
-cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
+   cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
 
-chmod +x ~/.config/bspwm/bspwmrc
+   chmod +x ~/.config/bspwm/bspwmrc
 
 
 **plymouth configuration**
@@ -141,6 +141,12 @@ sudo service [lightdm|kdm|gdm|mdm] restart
 
 ***
 
-** configure git** 
+sudo service systemd-networkd start
+
+nmtui-connect
+
+** configure git**
+ 
 git config --global user.name "user_name"
+
 git config --global user.email "email_id"
