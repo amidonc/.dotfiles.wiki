@@ -109,7 +109,7 @@ still a WIP / learning experience, i am no linux expert
 start installing X and a window manager
 ## xorg
 
-`sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome`
+`sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol accountsservice git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome librsvg2-bin`
 
 
 ***
