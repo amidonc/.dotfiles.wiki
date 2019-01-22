@@ -136,3 +136,10 @@ sudo service [lightdm|kdm|gdm|mdm] restart
 
 **open up terminal**
 <super> + enter
+
+
+***
+
+** configure git** 
+git config --global user.name "user_name"
+git config --global user.email "email_id"
