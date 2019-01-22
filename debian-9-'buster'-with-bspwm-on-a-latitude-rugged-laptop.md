@@ -111,6 +111,15 @@ start installing X and a window manager
 
 `sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol accountsservice git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome librsvg2-bin`
 
+**copy bspwm and sxhkdrc**
+
+mkdir -p ~/.config/bspwm ~/.config/sxhkdrc
+
+cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/bspwmrc
+
+cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/sxhkdrc
+
+chmod +x ~/.config/bspwm/bspwmrc
 
 ***
 
