@@ -132,7 +132,7 @@ sudo vim /etc/initramfs-tools/modules
     drm
     i915 modeset=1
 
-sudo service [lightdm|kdm|gdm|mdm] restart
+    sudo service [lightdm|kdm|gdm|mdm] restart
 
 **open up terminal**
 
