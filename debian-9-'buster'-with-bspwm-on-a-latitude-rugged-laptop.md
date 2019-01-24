@@ -132,12 +132,22 @@ sudo vim /etc/initramfs-tools/modules
     drm
     i915 modeset=1
 
-    sudo service [lightdm|kdm|gdm|mdm] restart
+`sudo service [lightdm|kdm|gdm|mdm] restart`
 
 **open up terminal**
 
     <super> + enter
 
+01
+$ xdpyinfo | grep dimensions
+01
+dimensions:    1366x768 pixels (361x203 millimeters)
+Here my resolution is 1366×768. I am going to find the line #GRUB_GFXMODE=640x480 in /etc/default/grub , uncomment the line and add in my resolution. Making it
+
+GRUB_GFXMODE=1366x768
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+
+sudo update-grub2
 
 ***
 
