@@ -68,7 +68,7 @@ still a WIP / learning experience, i am no linux expert
 	
 **install core packages, include apt-listbugs when running testing or unstable**
 
-   `apt install vim apt-listbugs build-essential firmware-atheros firmware-misc-nonfree `
+   `apt install vim apt-listbugs network-manager build-essential firmware-atheros firmware-misc-nonfree`
    `sudo reboot`
    
 **update to buster / unstable**
@@ -109,7 +109,7 @@ still a WIP / learning experience, i am no linux expert
 start installing X and a window manager
 ## xorg
 
-`sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol accountsservice git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager network-manager-gnome librsvg2-bin`
+`sudo apt install xorg xcb xdg-utils lightdm slick-greeter plymouth plymouth-theme upower pulseaudio pavucontrol accountsservice git curl scrot feh rxvt-unicode bspwm rofi sxhkd xbacklight compton dunst libnotify-bin rsync i3lock network-manager-gnome librsvg2-bin`
 
 **copying and modifying config files**
 
