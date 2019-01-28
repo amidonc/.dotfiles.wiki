@@ -563,3 +563,8 @@ __________________________
 # Go ROCK your fully enabled Plasma DE, and your properly encrypted Arch Linux system!!!
 
 __________________________
+
+mkdir /mnt/hostlvm
+mount --bind /run/lvm /mnt/hostlvm
+arch-chroot /mnt
+ln -s /hostlvm /run/lvm
